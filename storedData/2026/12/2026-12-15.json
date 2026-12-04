@@ -2,28 +2,6 @@
   "date": "2026-12-15",
   "data": [
     {
-      "lastYearRptDt": "12/16/2025",
-      "lastYearEPS": "$2.03",
-      "time": "time-not-supplied",
-      "symbol": "LEN",
-      "name": "Lennar Corporation",
-      "marketCap": "$18,915,448,800",
-      "fiscalQuarterEnding": "Nov/2026",
-      "epsForecast": "$1.44",
-      "noOfEsts": "7"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$2.03",
-      "time": "time-not-supplied",
-      "symbol": "LEN.B",
-      "name": "Lennar Corporation",
-      "marketCap": "$18,915,448,800",
-      "fiscalQuarterEnding": "Nov/2026",
-      "epsForecast": "",
-      "noOfEsts": "N/A"
-    },
-    {
       "lastYearRptDt": "12/10/2025",
       "lastYearEPS": "$3.03",
       "time": "time-after-hours",
