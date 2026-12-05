@@ -2,8 +2,8 @@
   "date": "2026-12-04",
   "data": [
     {
-      "lastYearRptDt": "11/14/2025",
-      "lastYearEPS": "($0.07)",
+      "eps": "($0.07)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "AREC",
       "name": "American Resources Corporation",
@@ -13,8 +13,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.24)",
+      "eps": "($0.24)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SIDU",
       "name": "Sidus Space, Inc.",
@@ -24,8 +24,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.01",
+      "eps": "$0.01",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "TORO",
       "name": "Toro Corp.",
@@ -35,8 +35,8 @@
       "noOfEsts": "N/A"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "eps": "$0.02",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "PVL",
       "name": "Permianville Royalty Trust",
@@ -46,8 +46,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.30",
+      "eps": "$0.30",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "TOUR",
       "name": "Tuniu Corporation",
@@ -57,8 +57,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "$0.02",
+      "eps": "$0.02",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "AAME",
       "name": "Atlantic American Corporation",
@@ -68,8 +68,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($0.88)",
+      "eps": "($0.88)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "CELU",
       "name": "Celularity Inc.",
@@ -79,8 +79,8 @@
       "noOfEsts": "2"
     },
     {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($22.17)",
+      "eps": "($22.17)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "SCLX",
       "name": "Scilex Holding Company",
@@ -90,8 +90,8 @@
       "noOfEsts": "N/A"
     },
     {
-      "lastYearRptDt": "11/14/2025",
-      "lastYearEPS": "($21.59)",
+      "eps": "($21.59)",
+      "surprise": "N/A",
       "time": "time-not-supplied",
       "symbol": "ENLV",
       "name": "Enlivex Ltd.",
