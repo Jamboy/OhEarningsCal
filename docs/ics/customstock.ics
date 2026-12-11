@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:RGsG0nyfk_UPWhjTakf56
+UID:-aQSbxMSmll01tsBwMo_I
 SUMMARY:Nebius 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Sep/2026。\n代码：NBIS，公司：Nebius，行业: 人工智能/基础设施。\n预计每股收益: ($0.6
 	1)，当前市值: $34\,971\,455\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol
@@ -42,9 +42,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:HJISVM_OZ_RrZHWR3v5BL
+UID:jDdBgpSCkMGepRF3M1uTd
 SUMMARY:Ondas 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Sep/2026。\n代码：ONDS，公司：Ondas，行业: 无线通信。\n预计每股收益: ($0.13)，当前市
 	值: $3\,097\,850\,370。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ONDS \
@@ -78,9 +78,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:V_GJJeIOvcen_yCvG1e05
+UID:S11nSZ9yI4jVJa5s2sTHS
 SUMMARY:Almonty Industries 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Sep/2026。\n代码：ALM，公司：Almonty Industries，行业: 基础材料/钨。\n预计每股收
 	益: $0.07，当前市值: $2\,201\,108\,220。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?s
@@ -114,9 +114,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-je2imTPv2NDj54CGqn9
+UID:Oc486W4XHAePwZJttbhxe
 SUMMARY:Us Antimony 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Sep/2026。\n代码：UAMY，公司：Us Antimony，行业: 基础材料/锑。\n预计每股收益: ($0
 	.02)，当前市值: $435\,537\,920。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=U
@@ -150,9 +150,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6crjMcKt6-fbTF-yCr_Vw
+UID:HyMIJr11z_lXAuP0Q6FQC
 SUMMARY:AIRO 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Sep/2026。\n代码：AIRO，公司：AIRO，行业: 航空科技。\n预计每股收益: ($0.61)，当前市值
 	: $176\,082\,016。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AIRO \n在富途
@@ -186,9 +186,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:HQQdKlczsM6eMq6_D8HuQ
+UID:5jM_s9UVpxa5hfLy3UOfp
 SUMMARY:Nova Minerals 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Sep/2026。\n代码：NVA，公司：Nova Minerals，行业: 基础材料/金。\n预计每股收益: ，当
 	前市值: $148\,576\,096。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NVA \n在
@@ -222,9 +222,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rmPn3z_5-gG9-4dZvMF1Q
+UID:ztlCAXIjeOyHhvduNcgQC
 SUMMARY:Eightco 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261113
 DESCRIPTION:财务季度：Sep/2026。\n代码：ORBS，公司：Eightco，行业: 科技服务。\n预计每股收益: ，当前市值: $2
 	82\,431\,040。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ORBS \n在富途查看：h
@@ -258,9 +258,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hqSoV3-WaTrnCPKhmb88A
+UID:3dIg7_TPpMoxm_Hq9lO_E
 SUMMARY:小鹏汽车 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261116
 DESCRIPTION:财务季度：Sep/2026。\n代码：XPEV，公司：小鹏汽车，行业: 汽车/新能源。\n预计每股收益: ，当前市值: $9\
 	,264\,538\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=XPEV \n在富途查看
@@ -294,9 +294,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:WgK5KVZGbV1IrUTmcnWwj
+UID:T27oqra3hBesA7ltuLA6U
 SUMMARY:Red Cat 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261116
 DESCRIPTION:财务季度：Sep/2026。\n代码：RCAT，公司：Red Cat，行业: 无人机科技。\n预计每股收益: ($0.20)，
 	当前市值: $539\,081\,730。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=RCAT \
@@ -330,9 +330,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hrqkMk-GqRZH6WZGmhmbN
+UID:o53hVAmjGSwWFAPiPrTHv
 SUMMARY:ASP Isotopes 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261116
 DESCRIPTION:财务季度：Sep/2026。\n代码：ASPI，公司：ASP Isotopes，行业: 材料科技。\n预计每股收益: ，当前市
 	值: $236\,096\,448。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ASPI \n在富
@@ -366,9 +366,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Q2AO2RFeMNIBCR0pN0jn9
+UID:qPjqCPkCahd0zGM-9-5vI
 SUMMARY:英伟达 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Oct/2026。\n代码：NVDA，公司：英伟达，行业: 半导体/AI。\n预计每股收益: $2.47，当前市值:
 	 $3\,746\,585\,900\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NVD
@@ -402,9 +402,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:_5Xln0_UALJ5gid4vBArR
+UID:qg-QvWSH10fnTGRsCIvIY
 SUMMARY:阿里巴巴 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：BABA，公司：阿里巴巴，行业: 电子商务。\n预计每股收益: $1.56，当前市值: 
 	$201\,817\,309\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BABA \n
@@ -438,9 +438,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:QXrcy13JI237I_VJX_nhE
+UID:Bhm39JIxxwfBb6l3I_fzj
 SUMMARY:拼多多 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：PDD，公司：拼多多，行业: 电子商务。\n预计每股收益: $2.61，当前市值: $1
 	22\,412\,098\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PDD \n在富途
@@ -474,9 +474,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:qrFBnFMEmgMrpDx6LrcFH
+UID:f1oiuXMMUQ-jcRbdRNk8i
 SUMMARY:NANO Nuclear Energy 盘后发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261130
 DESCRIPTION:财务季度：Sep/2026。\n代码：NNE，公司：NANO Nuclear Energy，行业: 核能。\n预计每股收益: 
 	($0.31)，当前市值: $512\,280\,320。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbo
@@ -510,9 +510,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:_5G-wJZ4TURVq-CELB6Y-
+UID:cRouC3a-6y3bOfzp_KbWN
 SUMMARY:蔚来汽车 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Sep/2026。\n代码：NIO，公司：蔚来汽车，行业: 汽车/新能源。\n预计每股收益: ($0.03)，当前市
 	值: $7\,241\,377\,800。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NIO \n
@@ -546,9 +546,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:QbtLrP2BALH5X_ZztTOO3
+UID:e6T9M497YhPSoWOD5ROr_
 SUMMARY:UiPath 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:财务季度：Oct/2026。\n代码：PATH，公司：UiPath，行业: 软件/AI。\n预计每股收益: $0.10，当前市
 	值: $5\,946\,383\,400。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PATH \
@@ -582,9 +582,9 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dRjmmzqDnYBuuW8a1P7ew
+UID:dnFV6PbCGztsNVGYpMRcs
 SUMMARY:博通 发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:财务季度：Oct/2026。\n代码：AVGO，公司：博通，行业: 半导体/网络。\n预计每股收益: $3.45，当前市值: 
 	$1\,510\,233\,340\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AVGO
@@ -618,12 +618,12 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fHXygF9TyauIw49JUAzzb
+UID:d_MfOWDXgCjudSOCtXarR
 SUMMARY:甲骨文 盘后发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261214
 DESCRIPTION:财务季度：Nov/2026。\n代码：ORCL，公司：甲骨文，行业: 软件/云服务。\n预计每股收益: $1.56，当前市值:
-	 $300\,408\,177\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ORCL \
+	 $292\,576\,690\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ORCL \
 	n在富途查看：https://www.futunn.com/hk/stock/ORCL-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -654,12 +654,12 @@ TRIGGER:-P14D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:zNwUdV0cqxK-3rWrC72BA
+UID:4cidG1yidRyQZHTnZZsgg
 SUMMARY:美光科技 盘后发布财报
-DTSTAMP:20261210T200422Z
+DTSTAMP:20261211T212208Z
 DTSTART;VALUE=DATE:20261217
-DESCRIPTION:财务季度：Nov/2026。\n代码：MU，公司：美光科技，行业: 半导体/存储。\n预计每股收益: $37.95，当前市值:
-	 $837\,192\,120\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MU \n在
+DESCRIPTION:财务季度：Nov/2026。\n代码：MU，公司：美光科技，行业: 半导体/存储。\n预计每股收益: $38.01，当前市值:
+	 $803\,991\,260\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MU \n在
 	富途查看：https://www.futunn.com/hk/stock/MU-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
