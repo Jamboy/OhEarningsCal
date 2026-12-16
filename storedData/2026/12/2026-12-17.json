@@ -211,17 +211,6 @@
       "noOfEsts": "1"
     },
     {
-      "lastYearRptDt": "12/04/2025",
-      "lastYearEPS": "($0.29)",
-      "time": "time-not-supplied",
-      "symbol": "HUCK",
-      "name": "Huckleberry.ai, Inc.",
-      "marketCap": "$146,988,000",
-      "fiscalQuarterEnding": "Oct/2026",
-      "epsForecast": "",
-      "noOfEsts": "N/A"
-    },
-    {
       "lastYearRptDt": "N/A",
       "lastYearEPS": "$0.17",
       "time": "time-not-supplied",
@@ -235,7 +224,7 @@
     {
       "lastYearRptDt": "12/18/2025",
       "lastYearEPS": "$0.01",
-      "time": "time-not-supplied",
+      "time": "time-pre-market",
       "symbol": "OCC",
       "name": "Optical Cable Corporation",
       "marketCap": "$66,138,340",
@@ -251,17 +240,6 @@
       "name": "LEIFRAS Co., Ltd.",
       "marketCap": "$36,122,496",
       "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($4.35)",
-      "time": "time-not-supplied",
-      "symbol": "BCTX",
-      "name": "BriaCell Therapeutics Corp.",
-      "marketCap": "$23,626,200",
-      "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
       "noOfEsts": "1"
     },
@@ -339,17 +317,6 @@
       "name": "Sports Entertainment Gaming Global Corporation ",
       "marketCap": "$2,384,648",
       "fiscalQuarterEnding": "Sep/2026",
-      "epsForecast": "",
-      "noOfEsts": "1"
-    },
-    {
-      "lastYearRptDt": "N/A",
-      "lastYearEPS": "($6.08)",
-      "time": "time-not-supplied",
-      "symbol": "PMCB",
-      "name": "PharmaCyte  Biotech, Inc.",
-      "marketCap": "$2,236,044",
-      "fiscalQuarterEnding": "Oct/2026",
       "epsForecast": "",
       "noOfEsts": "1"
     },
