@@ -157,6 +157,17 @@
     },
     {
       "lastYearRptDt": "N/A",
+      "lastYearEPS": "N/A",
+      "time": "time-after-hours",
+      "symbol": "SRXH",
+      "name": "SRX Global Inc.",
+      "marketCap": "$11,326,327",
+      "fiscalQuarterEnding": "Sep/2026",
+      "epsForecast": "",
+      "noOfEsts": "2"
+    },
+    {
+      "lastYearRptDt": "N/A",
       "lastYearEPS": "($8.41)",
       "time": "time-not-supplied",
       "symbol": "TRIB",
